@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model groups and favorites",
+    "description": "Enhances the DSH model menu with collapsible affiliation groups, star favorites, and a persistent favorites list.",
+    "detail": "docs/DETAIL.md"
+  }
+}
